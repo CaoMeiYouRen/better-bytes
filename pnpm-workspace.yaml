@@ -14,6 +14,7 @@ overrides:
   dot-prop: ^5.1.1
   ini@1: ^1.3.6
   "@vitest/mocker": 5.1.2
+  js-yaml@4: ^4.3.3
 onlyBuiltDependencies:
   - esbuild
   - unrs-resolver
